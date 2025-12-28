@@ -1,0 +1,9 @@
+.el-menu-demo {
+    display: flex;
+    justify-content: space-between;
+}
+
+.el-menu-item {
+    flex: 1;
+    text-align: center; /* 菜单项文本居中 */
+}
