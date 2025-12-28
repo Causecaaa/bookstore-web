@@ -20,7 +20,7 @@ const goBack = () => {
 
 const addToCart = async () => {
   if (!userStore.token) {
-    ElMessage.error('请先登录！111')
+    ElMessage.error('请先登录！11122')
     router.push('/login')
     return
   }
